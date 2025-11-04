@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "X/Twitter Date Scrubber",
+  "version": "0.1.0",
+  "description": "Adds a date picker to profile pages to jump to a specific month and year.",
+  "icons": {
+    "16": "images/icon-16.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*", "https://twitter.com/*"],
+      "js": ["content_script.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "permissions": ["storage"],
+  "host_permissions": ["https://x.com/*", "https://twitter.com/*"]
+}

@@ -1,0 +1,52 @@
+
+#date-scrubber-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #1DA1F2; 
+  color: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+#date-scrubber-container h3 {
+  margin: 0 0 5px 0;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+}
+
+#date-scrubber-container select,
+#date-scrubber-container input,
+#date-scrubber-container button {
+  font-size: 14px;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#date-scrubber-container select,
+#date-scrubber-container input {
+  background-color: #ffffff;
+  color: #14171A;
+}
+
+#date-scrubber-container button {
+  background-color: #ffffff;
+  color: #1DA1F2;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+#date-scrubber-container button:hover {
+  background-color: #f5f8fa;
+}
